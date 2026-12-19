@@ -148,6 +148,12 @@ export default function App() {
         setBackendStatus("Connected");
 
         const actualLogs = await getCloudLogs({ limit: 100 });
+        console.log("Fetched logs:", actualLogs);
+        console.log("Total logs:", actualLogs.length);
+        console.log(
+          "Severity values:",
+           actualLogs.map(log => log.severity)
+);
         setLogs(actualLogs);
 
         setApiError("");
