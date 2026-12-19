@@ -1,7 +1,7 @@
 
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
-
+from fastapi.middleware.cors import CORSMiddleware
 from agents.log_analysis_agent import analyze_logs
 from tools.log_reader import read_logs
 from coordinator import run_full_investigation
@@ -16,7 +16,16 @@ app = FastAPI(
     version="1.1.0"
 )
 
-
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "https://sentinelai-five.vercel.app",
+        "https://sentinelai-git-main-rakesh-kurimetis-projects.vercel.app",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 # Allow requests from the React frontend
 app.add_middleware(
     CORSMiddleware,
