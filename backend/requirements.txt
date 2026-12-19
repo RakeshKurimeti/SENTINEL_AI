@@ -5,3 +5,4 @@ pydantic
 psutil
 uvicorn
 fastapi
+supabase
