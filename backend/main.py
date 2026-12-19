@@ -27,17 +27,19 @@ app.add_middleware(
     allow_headers=["*"],
 )
 # Allow requests from the React frontend
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
         "http://localhost:5174",
-        "https://YOUR-NEW-DOMAIN.vercel.app",
+        "https://sentinelai-hack.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
 
 
 # --------------------------------------------------
