@@ -19,7 +19,7 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://sentinelai-five.vercel.app",
+        "https://sentinelai-hack.vercel.app",
         "https://sentinelai-git-main-rakesh-kurimetis-projects.vercel.app",
     ],
     allow_credentials=True,
