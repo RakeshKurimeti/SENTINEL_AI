@@ -1,0 +1,27 @@
+
+[
+  {
+    "timestamp": "2026-12-19T10:00:00",
+    "service": "payment-service",
+    "level": "INFO",
+    "message": "Payment service started successfully"
+  },
+  {
+    "timestamp": "2026-12-19T10:01:00",
+    "service": "payment-service",
+    "level": "ERROR",
+    "message": "Database connection timeout"
+  },
+  {
+    "timestamp": "2026-12-19T10:01:05",
+    "service": "order-service",
+    "level": "ERROR",
+    "message": "Payment processing failed"
+  },
+  {
+    "timestamp": "2026-12-19T10:02:00",
+    "service": "payment-service",
+    "level": "WARNING",
+    "message": "Retrying database connection"
+  }
+]

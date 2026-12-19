@@ -1,0 +1,11 @@
+{
+  "database": "orders_db",
+  "status": "DEGRADED",
+  "cpu_usage_percent": 94,
+  "memory_usage_percent": 88,
+  "active_connections": 98,
+  "max_connections": 100,
+  "connection_timeout_count": 15,
+  "slow_queries_count": 23,
+  "replication_status": "HEALTHY"
+}
