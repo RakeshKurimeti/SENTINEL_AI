@@ -1,8 +1,8 @@
+fastapi
+uvicorn
+supabase
 langgraph
 langchain-google-genai
 python-dotenv
 pydantic
 psutil
-uvicorn
-fastapi
-supabase
